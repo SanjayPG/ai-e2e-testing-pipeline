@@ -42,8 +42,8 @@ A comprehensive, AI-powered end-to-end testing pipeline that automates the entir
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/e2e-testing-pipeline.git
-   cd e2e-testing-pipeline
+   git clone https://github.com/SanjayPG/ai-e2e-testing-pipeline.git
+   cd ai-e2e-testing-pipeline
    ```
 
 2. **Backend Setup**
@@ -243,7 +243,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- 🐛 **Issues**: [GitHub Issues](https://github.com/yourusername/e2e-testing-pipeline/issues)
+- 🐛 **Issues**: [GitHub Issues](https://github.com/SanjayPG/ai-e2e-testing-pipeline/issues)
 - 📖 **Documentation**: Check the `/docs` folder for detailed guides
 - 💬 **Discussions**: Use GitHub Discussions for questions
 
